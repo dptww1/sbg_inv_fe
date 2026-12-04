@@ -375,10 +375,11 @@ export const pluralName = figure => figure.plural_name || figure.name;
  */
 export const resourceIcon = res => {
   switch (res.resource_type) {
-  case "podcast":      return K.ICON_STRINGS.podcast;
-  case "video_replay": return K.ICON_STRINGS.video_replay;
-  case "web_replay":   return K.ICON_STRINGS.web_replay;
-  default:             return "";
+  case "magazine_replay": return K.ICON_STRINGS.magazine_replay;
+  case "podcast":         return K.ICON_STRINGS.podcast;
+  case "video_replay":    return K.ICON_STRINGS.video_replay;
+  case "web_replay":      return K.ICON_STRINGS.web_replay;
+  default:                return "";
   }
 };
 
