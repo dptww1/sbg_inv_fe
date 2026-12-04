@@ -31,7 +31,7 @@ const domScenarioResourceItem = item => [
     m(m.route.Link, { href: "/scenarios/" + item.scenario_id }, item.scenario_name)),
   m(".type-link-container",
     m("span.icon", U.resourceIcon(item)),
-    m("span", m("a", { href: item.url }, item.title)))
+    U.resourceReference(item))
 ];
 
 //========================================================================
