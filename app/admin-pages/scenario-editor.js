@@ -68,10 +68,11 @@ const domResources = () => [
                       {
                         commitFn: saveResource,
                         initialData: r,
-                        options: RESOURCE_OPTIONS
+                        options: RESOURCE_OPTIONS,
+                        saveButtonText: "Save Resource"
                       })
                   : [
-                      m("li", r.title,
+                      m("li", U.resourceReference(r),
                         m("span.action",
                           {
                             onclick: () => loadResource(r, idx)
@@ -87,7 +88,8 @@ const domResources = () => [
           m(ResourceEditor,
             {
               commitFn: saveResource,
-              options: RESOURCE_OPTIONS
+              options: RESOURCE_OPTIONS,
+              saveButtonText: "Add Resource"
             })
         ]
       : null
