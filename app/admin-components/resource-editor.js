@@ -28,6 +28,7 @@ let title = "Add New Resource";
  * @vattr {?Object} initialData - resource record from the back end containing
  *     the initial data for the form fields; resource fields should be
  *     primitive types, not Mithril streams
+ * @vattr {?string} saveButtonText - text to use on the `Save` button
  */
 export const ResourceEditor = () => {
   let expanded = false;
@@ -87,7 +88,7 @@ export const ResourceEditor = () => {
               initializeResource(vnode);
             }
           },
-          "Save"),
+          vnode.attrs.saveButtonText || "Save"),
 
         m("button",
           {
